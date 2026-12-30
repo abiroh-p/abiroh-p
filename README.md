@@ -1,6 +1,6 @@
 # Abishek Prasad
 
-### Backend Engineer • MLOps Engineer • Machine Learning Enthusiast
+### Backend Engineer • MLOps Engineer • Devops Enthusiast
 
 ---
 
